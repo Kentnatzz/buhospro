@@ -1,0 +1,16 @@
+node_modules/
+.nuxt/
+.output/
+.data/
+.nitro/
+.cache/
+dist/
+.env
+.env.*
+!.env.example
+backend/supabase/.temp/
+backend/supabase/.branches/
+*.log
+.DS_Store
+Thumbs.db
+.vercel

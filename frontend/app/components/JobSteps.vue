@@ -1,0 +1,1 @@
+<script setup lang="ts">defineProps<{status:string}>();const steps=['Requested','Quoted','Accepted','Scheduled','In progress','Completed']</script><template><div class="row" style="gap:6px"><span v-for="(s,i) in steps" :key="s" class="badge" :class="steps.indexOf(status)>=i?'green':''">{{i+1}}. {{s}}</span></div></template>

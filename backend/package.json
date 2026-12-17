@@ -1,0 +1,15 @@
+{
+  "name": "buhospro-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "db:new": "supabase migration new",
+    "db:push": "supabase db push --remote",
+    "check": "node --env-file=.env scripts/check-connection.mjs",
+    "seed": "node --env-file=.env scripts/seed.mjs",
+    "make-admin": "node --env-file=.env scripts/make-admin.mjs"
+  },
+  "devDependencies": { "supabase": "^3.6.0" },
+  "dependencies": { "@supabase/supabase-js": "^2.120.0" }
+}

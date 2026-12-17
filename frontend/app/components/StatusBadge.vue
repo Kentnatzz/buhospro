@@ -1,0 +1,1 @@
+<script setup lang="ts">const props=defineProps<{status:string}>();const tone=computed(()=>['Completed','Accepted','Scheduled'].includes(props.status)?'green':['Quoted','In progress'].includes(props.status)?'orange':['Declined','Cancelled'].includes(props.status)?'red':'blue')</script><template><span class="badge" :class="tone">{{status}}</span></template>

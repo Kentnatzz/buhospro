@@ -1,0 +1,1 @@
+export default defineNuxtRouteMiddleware(async()=>{const {user,loadProfile}=useBuhos();if(!user.value)return navigateTo('/login');const p=await loadProfile();if(p?.role!=='admin')return navigateTo('/jobs')})

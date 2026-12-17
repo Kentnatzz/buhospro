@@ -1,0 +1,1 @@
+export default defineAppConfig({ brand: { name: 'BuhosPro', fullName: 'BuhosPro Concreting Services', tagline: 'Driveways, slabs, footings and more, done right', area: 'Serving your local area', phone: '0917 000 0001', email: 'hello@example.com' } })
